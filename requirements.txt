@@ -1,0 +1,9 @@
+datasets<3.0.0
+sentence-transformers<4.50.0
+huggingface-hub<1.0
+pinecone==11.1.0
+python-dotenv==1.2.4
+torch==2.2.2
+transformers<4.50.0
+numpy==1.26.4
+pyarrow<17.0.0
